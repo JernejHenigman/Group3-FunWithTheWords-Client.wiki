@@ -18,8 +18,8 @@ Using the app, the users login to the public screen and the game can only begin 
 The game consists of three rounds were each round lasts for 60 seconds. After the three rounds, users scores are summed up and the 1st, 2nd & 3rd place are displayed on the public screen and on the mobile Android devices.
 
 # Features
-* Fun with words is a fast paced game.
-* Fun with words can be played by up to six users.
-* Fun with words uses a lot of everyday words that gets scrambled.
-* Fun with words will change the users keyboard layout during gameplay.
-* Fun with words has practically no learning curve, which makes it easy to play.
+* _Fun with words_ is a fast paced game.
+* _Fun with words_ can be played by up to six users.
+* _Fun with words_ uses a lot of everyday words that gets scrambled.
+* _Fun with words_ will change the users keyboard layout during gameplay.
+* _Fun with words_ has virtually no learning curve, which makes it fun and easy to play.
