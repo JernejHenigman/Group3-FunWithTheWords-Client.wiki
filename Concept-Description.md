@@ -19,6 +19,7 @@ The game consists of three rounds were each round lasts for 60 seconds. After th
 
 # Features
 * Fun with words is a fast paced game.
+* Fun with words can be played by up to six users.
 * Fun with words uses a lot of everyday words that gets scrambled.
 * Fun with words will change the users keyboard layout during gameplay.
 * Fun with words has practically no learning curve, which makes it easy to play.
