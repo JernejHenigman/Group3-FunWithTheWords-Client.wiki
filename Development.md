@@ -11,11 +11,10 @@
 * Started developing game logic
 * First scatches of UI
 
-
-
 ## Third week
--User Interface (UI) done.
--Game logic done
+* User Interface (UI) completed
+* Game logic completed
+
 ## Forth week
--Optimization
--Debuggind
+* Optimization
+* Debugging
