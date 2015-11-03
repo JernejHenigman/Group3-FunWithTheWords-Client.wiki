@@ -1,7 +1,9 @@
 ## First week
-*Client keyboard prototype 
-*Basic connection to firebase
-*Basic communication between server-client
+* Client keyboard prototype 
+* Basic connection to firebase
+* Basic communication between server-client
+
+
 
 ## Second week
 -Client keyboard completed
