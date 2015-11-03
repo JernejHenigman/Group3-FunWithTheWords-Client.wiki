@@ -6,10 +6,13 @@
 
 
 ## Second week
--Client keyboard completed
--Communication between public screen (server) and android devices (clients) finished.
--Started developing game logic
--First scatches of UI
+* Client keyboard completed
+* Communication between public screen (server) and android devices (clients) finished.
+* Started developing game logic
+* First scatches of UI
+
+
+
 ## Third week
 -User Interface (UI) done.
 -Game logic done
