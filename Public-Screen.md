@@ -1,8 +1,8 @@
-# Welcome Screen
+## Welcome Screen
 [[images/welcomeScreen.png]]
-# Next Round
+## Next Round
 [[images/nextRound.png]]
-# Game Play
+## Game Play
 [[images/gamePlay.png]]
-# Final Screen - results
+## Final Screen - results
 [[images/results.png]]
