@@ -8,7 +8,7 @@
 ### Final Screen - results
 [[images/results.png]]
 # Final design
-[[images/welcomeScreenFinal.png]]
+[[images/lobbyFinal.png]]
 ### Next Round
 [[images/nextRoundFinal.png]]
 ### Game Play
